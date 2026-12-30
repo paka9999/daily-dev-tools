@@ -1,0 +1,18 @@
+# Local configuration and dependencies
+.env
+.env.*
+*.env
+*.pem
+*.key
+node_modules/
+.venv/
+__pycache__/
+
+# Editor and test output
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+coverage/
+*.log
+.tmp/
