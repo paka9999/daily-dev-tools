@@ -9,6 +9,7 @@ Small tools and AI skills for everyday development. Open a folder for examples, 
 | 공개일 (KST) | 도구 · Tool | 언제 쓰나요? · Use case |
 | --- | --- | --- |
 | 2026-12-30 | [Clone Gap](tools/clone-gap/) | 커밋 전에 README와 SKILL.md에서 내 PC에만 있는 파일을 찾습니다. Catch links that a fresh clone would lose. |
+| 2026-12-31 | [Josa Preview](tools/josa-preview/) | 한국어 JSON 문구에서 이름의 받침에 따라 달라지는 조사를 확인합니다. Preview Korean particles with two sample names. |
 
 ## 첫 도구 써보기 · Try Clone Gap
 
