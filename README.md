@@ -10,6 +10,7 @@ Small tools and AI skills for everyday development. Open a folder for examples, 
 | --- | --- | --- |
 | 2026-12-30 | [Clone Gap](tools/clone-gap/) | 커밋 전에 README와 SKILL.md에서 내 PC에만 있는 파일을 찾습니다. Catch links that a fresh clone would lose. |
 | 2026-12-31 | [Josa Preview](tools/josa-preview/) | 한국어 JSON 문구에서 이름의 받침에 따라 달라지는 조사를 확인합니다. Preview Korean particles with two sample names. |
+| 2027-01-02 | [Resume Here](skills/resume-here/) | 작업 메모와 Git 변경을 다음 대화용 다섯 줄로 정리합니다. Turn notes and code changes into a five-line handoff with verification status. |
 
 ## 첫 도구 써보기 · Try Clone Gap
 

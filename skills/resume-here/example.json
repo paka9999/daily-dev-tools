@@ -1,0 +1,13 @@
+{
+  "goal": "오프라인에서도 상품 이름으로 검색할 수 있게 한다.",
+  "files": [
+    { "path": "src/search.ts", "change": "검색어 앞뒤 공백 제거" },
+    { "path": "test/search.test.ts", "change": "공백 검색어 사례 추가" }
+  ],
+  "checks": [
+    { "command": "npm run build", "current": true, "exitCode": 0 },
+    { "command": "node --test", "current": false, "exitCode": 0 }
+  ],
+  "open": "공백만 입력하면 저장된 상품이 모두 보이는가?",
+  "next": "오프라인에서 공백을 입력해 저장된 상품 수와 결과 수를 비교한다."
+}
